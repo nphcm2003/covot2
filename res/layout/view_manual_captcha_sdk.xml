@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="#00000000" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/colorBlack" android:gravity="center" android:id="@id/tvCode" android:background="@drawable/bg_gray_radius_8" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="90.0dp" android:minHeight="45.0dp" android:paddingStart="25.0dp" android:paddingEnd="25.0dp" />
+    <EditText android:gravity="center" android:id="@id/edtCode" android:background="@drawable/bg_gray_iron_radius_8" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="90.0dp" android:minHeight="45.0dp" android:cursorVisible="true" android:maxLength="3" android:inputType="numberSigned" android:paddingStart="25.0dp" android:paddingEnd="25.0dp" android:layout_marginStart="20.0dp" />
+    <ImageButton android:id="@id/btnRefresh" android:background="?selectableItemBackground" android:padding="5.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_refresh" android:scaleType="centerInside" android:layout_marginStart="20.0dp" />
+</LinearLayout>

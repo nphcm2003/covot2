@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <online.cmn.sdk.ui.views.ItemTabBarCustomView android:id="@id/tabOne" android:layout_width="match_parent" android:layout_height="wrap_content" app:itbcv_icon="@null" app:itbcv_imgHeight="32" app:itbcv_imgWidth="32" app:itbcv_title="@string/notification" />
+    <online.cmn.sdk.ui.views.ItemTabBarCustomView android:id="@id/tabTwo" android:layout_width="match_parent" android:layout_height="wrap_content" app:itbcv_icon="@null" app:itbcv_imgHeight="32" app:itbcv_imgWidth="32" app:itbcv_title="@string/event" />
+    <online.cmn.sdk.ui.views.ItemTabBarCustomView android:id="@id/tabThree" android:layout_width="match_parent" android:layout_height="wrap_content" app:itbcv_icon="@null" app:itbcv_imgHeight="32" app:itbcv_imgWidth="32" app:itbcv_title="@string/kul" />
+    <online.cmn.sdk.ui.views.ItemTabBarCustomView android:id="@id/tabFour" android:layout_width="match_parent" android:layout_height="wrap_content" app:itbcv_icon="@null" app:itbcv_imgHeight="32" app:itbcv_imgWidth="32" app:itbcv_title="@string/Vip" />
+</LinearLayout>

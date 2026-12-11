@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <HorizontalScrollView android:scrollbarThumbHorizontal="@drawable/background_scroll_bar" android:scrollbars="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:fillViewport="true" android:fadeScrollbars="false">
+        <LinearLayout android:orientation="horizontal" android:id="@id/lnButton" android:layout_width="0.0dp" android:layout_height="match_parent">
+            <online.cmn.sdk.ui.views.ItemButtonCustomView android:id="@id/btnOne" android:layout_width="65.0dp" android:layout_height="90.0dp" app:ibltwv_icon="@null" app:ibltwv_marginLeft="10" app:ibltwv_marginRight="10" app:ibltwv_marginTop="10" app:ibltwv_title="@string/home" />
+            <online.cmn.sdk.ui.views.ItemButtonCustomView android:id="@id/btnTwo" android:layout_width="65.0dp" android:layout_height="90.0dp" app:ibltwv_icon="@null" app:ibltwv_marginLeft="10" app:ibltwv_marginRight="10" app:ibltwv_marginTop="10" app:ibltwv_title="@string/fan_page" />
+            <online.cmn.sdk.ui.views.ItemButtonCustomView android:id="@id/btnThree" android:layout_width="65.0dp" android:layout_height="90.0dp" app:ibltwv_icon="@null" app:ibltwv_marginLeft="10" app:ibltwv_marginRight="10" app:ibltwv_marginTop="10" app:ibltwv_title="@string/group" />
+            <online.cmn.sdk.ui.views.ItemButtonCustomView android:id="@id/btnFour" android:layout_width="65.0dp" android:layout_height="90.0dp" app:ibltwv_icon="@null" app:ibltwv_marginLeft="10" app:ibltwv_marginRight="10" app:ibltwv_marginTop="10" app:ibltwv_title="@string/chat_admin" />
+            <online.cmn.sdk.ui.views.ItemButtonCustomView android:id="@id/btnFive" android:layout_width="65.0dp" android:layout_height="90.0dp" app:ibltwv_icon="@null" app:ibltwv_marginLeft="10" app:ibltwv_marginRight="10" app:ibltwv_marginTop="10" app:ibltwv_title="@string/contact" />
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="height_button">45.0dp</dimen>
+    <dimen name="height_input">38.0sp</dimen>
+    <dimen name="height_tablayout">56.0dp</dimen>
+    <dimen name="margin_top">10.0dp</dimen>
+    <dimen name="padding_text">6.0dp</dimen>
+    <dimen name="padding_top">16.0dp</dimen>
+    <dimen name="text_large_size">18.0sp</dimen>
+    <dimen name="text_llarge_size">24.0sp</dimen>
+    <dimen name="text_medium_size">16.0sp</dimen>
+    <dimen name="text_normal_size">14.0sp</dimen>
+    <dimen name="text_size_button">17.0sp</dimen>
+    <dimen name="text_size_input">14.0sp</dimen>
+    <dimen name="text_small_size">12.0sp</dimen>
+</resources>
